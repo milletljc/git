@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+  <title id="title">高端宠物店接待零售区</title>
+  <desc id="desc">带有中式格栅、玉绿色前台、木饰面和宠物用品陈列的高端宠物店接待区。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8ed"/><stop offset=".52" stop-color="#edf7f4"/><stop offset="1" stop-color="#f8d6ca"/></linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f4a35"/><stop offset="1" stop-color="#b68154"/></linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ccfbd"/><stop offset="1" stop-color="#2c8f7b"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#22383d" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#wall)"/>
+  <path d="M0 764h1536v260H0z" fill="#efe5d5"/><path d="M0 764h1536" stroke="#d7c7b3" stroke-width="8"/>
+  <rect x="126" y="132" width="438" height="544" rx="24" fill="#fffdf8" opacity=".78"/>
+  <g stroke="#8b674a" stroke-width="12" opacity=".82"><path d="M172 172v464M242 172v464M312 172v464M382 172v464M452 172v464"/><path d="M146 248h392M146 362h392M146 476h392M146 590h392"/></g>
+  <path d="M662 148h566c42 0 76 34 76 76v400H586V224c0-42 34-76 76-76z" fill="#fbfffe" opacity=".9"/>
+  <path d="M654 212h592v48H654z" fill="#e5b86e"/>
+  <g fill="#2c8f7b" opacity=".82"><circle cx="772" cy="370" r="42"/><circle cx="1034" cy="370" r="42"/><circle cx="903" cy="438" r="58"/></g>
+  <g fill="#f7d2c7"><rect x="698" y="526" width="104" height="72" rx="12"/><rect x="834" y="526" width="104" height="72" rx="12"/><rect x="970" y="526" width="104" height="72" rx="12"/><rect x="1106" y="526" width="104" height="72" rx="12"/></g>
+  <g filter="url(#shadow)"><path d="M458 656h612c40 0 72 32 72 72v150H386V728c0-40 32-72 72-72z" fill="url(#jade)"/><path d="M486 702h628v116H486z" fill="#fff8ed" opacity=".18"/><rect x="548" y="728" width="428" height="46" rx="23" fill="#fff8ed" opacity=".72"/></g>
+  <g transform="translate(1160 654)"><path d="M92 180c-38 0-70-28-74-66-4-42 22-80 62-92 12 18 30 30 52 34 16-18 38-26 64-22 16 40 4 84-30 114-20 18-46 32-74 32z" fill="#d79c73"/><path d="M82 58c-18-42-54-48-72-22 8 28 32 48 64 54" fill="#d79c73" stroke="#7a523f" stroke-width="8"/><circle cx="92" cy="106" r="8" fill="#203338"/><circle cx="146" cy="106" r="8" fill="#203338"/><path d="M108 132c18 12 42 12 60 0" fill="none" stroke="#7a523f" stroke-width="8" stroke-linecap="round"/></g>
+  <path d="M102 858c266 54 486 66 742 28 190-28 366-20 590 42v96H102z" fill="#d8c6ad" opacity=".38"/>
+</svg>

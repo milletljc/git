@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+  <title id="title">高端宠物店休憩陪伴区</title>
+  <desc id="desc">高端中国宠物店的猫犬休憩区，有月洞门、竹影、软垫、开放活动空间和温暖灯光。</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8ed"/><stop offset=".48" stop-color="#f6eee1"/><stop offset="1" stop-color="#d9f0ec"/></linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fefcf7"/><stop offset="1" stop-color="#b8e8df"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#22383d" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#room)"/><rect y="732" width="1536" height="292" fill="#eadfcf"/>
+  <circle cx="768" cy="404" r="250" fill="none" stroke="#2c8f7b" stroke-width="34" opacity=".72"/><circle cx="768" cy="404" r="206" fill="url(#moon)" opacity=".76"/>
+  <g stroke="#8b674a" stroke-width="9" opacity=".66"><path d="M664 194c-30 172-28 330 6 474"/><path d="M716 188c-20 170-18 332 8 482"/><path d="M848 188c28 166 28 326-4 480"/><path d="M902 206c22 154 16 304-18 452"/><path d="M614 326c68 18 118 42 156 72"/><path d="M880 326c-64 20-116 48-156 84"/></g>
+  <rect x="130" y="150" width="268" height="510" rx="24" fill="#fffdf8" opacity=".82"/><g stroke="#b68154" stroke-width="10" opacity=".72"><path d="M188 210v392M264 210v392M340 210v392"/><path d="M162 284h210M162 398h210M162 512h210"/></g>
+  <rect x="1118" y="168" width="260" height="460" rx="28" fill="#fffdf8" opacity=".86"/><g fill="#2c8f7b" opacity=".84"><path d="M1178 246h140v34h-140z"/><path d="M1178 340h140v34h-140z"/><path d="M1178 434h140v34h-140z"/></g>
+  <g filter="url(#shadow)"><path d="M296 696h420c48 0 88 38 88 86v86H208v-86c0-48 40-86 88-86z" fill="#7ccfbd"/><path d="M886 706h380c44 0 80 36 80 80v82H806v-82c0-44 36-80 80-80z" fill="#ef806f"/></g>
+  <g transform="translate(354 586)"><path d="M148 196c-56 0-102-44-102-100 0-48 34-90 80-100 18 24 44 38 78 40 26-20 58-24 94-12 18 58-18 124-84 154-20 10-42 18-66 18z" fill="#f1ba91"/><path d="M96 48C62 2 24 12 14 46c18 28 46 44 82 46" fill="#f1ba91" stroke="#805a48" stroke-width="8"/><circle cx="138" cy="92" r="8" fill="#203338"/><circle cx="210" cy="92" r="8" fill="#203338"/><path d="M156 126c24 16 54 16 78 0" fill="none" stroke="#805a48" stroke-width="8" stroke-linecap="round"/></g>
+  <g transform="translate(942 592)"><path d="M62 176c-22-62-8-120 40-154 24 20 54 30 90 30 30 0 58-10 84-30 50 36 62 94 40 154H62z" fill="#f7f0e6"/><path d="M106 46C92 2 58-8 34 22c8 34 32 58 72 72" fill="#f7f0e6" stroke="#7f5948" stroke-width="8"/><path d="M264 46c14-44 48-54 72-24-8 34-32 58-72 72" fill="#f7f0e6" stroke="#7f5948" stroke-width="8"/><circle cx="140" cy="102" r="8" fill="#203338"/><circle cx="230" cy="102" r="8" fill="#203338"/><path d="M168 136c18 12 36 12 54 0" fill="none" stroke="#7f5948" stroke-width="8" stroke-linecap="round"/></g>
+  <path d="M118 922c184-44 392-52 624-22 284 38 502 20 678-54v178H118z" fill="#d2b892" opacity=".32"/>
+</svg>
